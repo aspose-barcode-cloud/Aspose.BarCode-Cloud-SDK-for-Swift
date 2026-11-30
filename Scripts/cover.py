@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python
 """Coverage gate for the generated Swift SDK (`make cover`).
 
 Runs the test suite with code coverage, exports the profile as LCOV with
