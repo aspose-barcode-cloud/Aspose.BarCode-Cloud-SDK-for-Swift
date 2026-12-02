@@ -25,7 +25,7 @@ if [ -n "$config_file" ]; then
     config_values=()
     while IFS= read -r config_line; do
         config_values+=("$config_line")
-    done < <(python3 - "$config_file" <<'PY'
+    done < <(python - "$config_file" <<'PY'
 import json
 import sys
 
@@ -108,7 +108,7 @@ sanitize_log() {
     SNIPPET_ACCESS_TOKEN="$access_token" \
     SNIPPET_CLIENT_ID="$client_id" \
     SNIPPET_CLIENT_SECRET="$client_secret" \
-    python3 - "$log_file" <<'PY'
+    python - "$log_file" <<'PY'
 import os
 import sys
 
@@ -137,7 +137,7 @@ prepare_snippet() {
     SNIPPET_CLIENT_ID="$client_id" \
     SNIPPET_CLIENT_SECRET="$client_secret" \
     SNIPPET_IS_MANUAL_FETCH="$([ "$(basename "$source_file")" = "manual_fetch_token.swift" ] && echo "1" || echo "0")" \
-    python3 - "$target_file" <<'PY'
+    python - "$target_file" <<'PY'
 import os
 import re
 import sys
