@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v26.12.0
+
+* Updated generated client version for the Aspose.BarCode Cloud 26.12.0 release.
+
 ## v26.11.0
 
 * November 2026 Release
