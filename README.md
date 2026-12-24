@@ -35,10 +35,10 @@ file name; the image format is independent of the file extension.
 Add the package to your SwiftPM dependencies after the repository is published:
 
 ```swift
-.package(url: "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Swift.git", from: "26.11.0")
+.package(url: "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Swift.git", from: "26.12.0")
 ```
 
-Releases use the BarCode SDK tag style, for example `v26.11.0`. SwiftPM version requirements still use the semantic version value without the `v` prefix.
+Releases use the BarCode SDK tag style, for example `v26.12.0`. SwiftPM version requirements still use the semantic version value without the `v` prefix.
 
 Then import the module:
 
